@@ -1,0 +1,6 @@
+{
+  "name": "Twisted Steel Barbell",
+  "description": "24/7 hardcore strength training and powerlifting warehouse gym in Kyle / South Austin, TX. Competition racks, calibrated plates, outdoor turf, recovery massage chairs, and transparent memberships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
